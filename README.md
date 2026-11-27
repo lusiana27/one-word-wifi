@@ -1,27 +1,32 @@
-# One Word for Your Wi-Fi — Peekaboo
+# One Word for Your Wi-Fi — Ghosted
 
 [![make.fun](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 [![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/lusiana27/one-word-wifi/rank.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 [![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/lusiana27/one-word-wifi/reward.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 
-One word for my Wi-Fi: **Peekaboo** — 8 characters, one word, no
-explanation needed. Home Wi-Fi plays peekaboo: full bars one second,
-gone the next, back again just as you give up. It is funny at once,
-true to how Wi-Fi actually behaves, and it works as a network name.
+One word for my Wi-Fi: **Ghosted**.
 
-## The entry
+It shows up in the network list, then vanishes the moment you need it —
+seen, then gone, no reply. Every home knows this Wi-Fi: full bars one
+second, nothing the next, right in the middle of the thing that mattered.
 
-`main.py` (Python standard library only) writes the single word to
-`/output/entry.txt`. The gate requires UTF-8 text of 1–20 characters,
-not only whitespace — this entry is 8 characters.
+Why it fits the brief: it is on-subject (Wi-Fi as lived, not as advertised),
+funny at once with no explanation needed, true to how home Wi-Fi actually
+behaves, and a fresh angle on the familiar annoyance instead of the words
+everyone reaches for.
 
-## Run
+## Entry
+
+`main.py` (Python stdlib only) writes exactly one word to `/output/entry.txt`:
+
+```
+Ghosted
+```
+
+Run it:
 
 ```sh
 python3 -S main.py
-cat /output/entry.txt
 ```
 
-## Referral
-
-[Join make.fun](https://make.fun/r/j11vkafs)
+Referral: j11vkafs
